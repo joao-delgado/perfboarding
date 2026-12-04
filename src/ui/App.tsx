@@ -40,7 +40,7 @@ function migrate(p: Project): Project {
 }
 
 /** The project opened when the URL names none. */
-const DEFAULT_PROJECT = 'tiny-cam'
+const DEFAULT_PROJECT = 'tiny'
 
 /**
  * Which bundled project the URL asks for: the last path segment, so
